@@ -54,7 +54,7 @@
 
 ### Лицензия
 
-[GPL-2.0-or-later](LICENSE) © 2026 Evgeny Fed
+[GPL-2.0-or-later](LICENSE) © 2026 Евгений Федь
 
 ---
 
@@ -78,4 +78,4 @@ Download the zip from [Releases](https://github.com/zhekasystema/lean-banners/re
 
 ### License
 
-[GPL-2.0-or-later](LICENSE) © 2026 Evgeny Fed
+[GPL-2.0-or-later](LICENSE) © 2026 Евгений Федь
