@@ -7,7 +7,7 @@
  * Requires PHP: 7.4
  * Author: Евгений Федь
  * Author URI: https://github.com/zhekasystema
- * Plugin URI: https://github.com/zhekasystema/lean-banners
+ * Plugin URI: https://github.com/zhekasystema/wp-lean-banners
  * License: GPL-2.0-or-later
  * Text Domain: lean-banners
  * Update URI: false

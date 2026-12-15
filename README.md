@@ -49,7 +49,7 @@
 
 ### Установка
 
-1. Скачайте zip из [Releases](https://github.com/zhekasystema/lean-banners/releases) и установите через «Плагины → Добавить новый → Загрузить», или скопируйте папку `lean-banners` в `wp-content/plugins/`.
+1. Скачайте zip из [Releases](https://github.com/zhekasystema/wp-lean-banners/releases) и установите через «Плагины → Добавить новый → Загрузить», или скопируйте папку `lean-banners` в `wp-content/plugins/`.
 2. Активируйте плагин, создайте зону в меню «Баннеры» и выведите её шорткодом или виджетом.
 
 ### Лицензия
@@ -74,7 +74,7 @@ The admin interface is in Russian.
 
 ### Installation
 
-Download the zip from [Releases](https://github.com/zhekasystema/lean-banners/releases) and upload it in Plugins → Add New, or copy the `lean-banners` folder to `wp-content/plugins/`, then activate.
+Download the zip from [Releases](https://github.com/zhekasystema/wp-lean-banners/releases) and upload it in Plugins → Add New, or copy the `lean-banners` folder to `wp-content/plugins/`, then activate.
 
 ### License
 
